@@ -1,0 +1,438 @@
+{
+  "schemaVersion": "1.0",
+  "format": "Custom landing-page design and content specification for Claude Code or v0; not a native import format",
+  "project": {
+    "name": "Yogi Tours",
+    "type": "Single-page responsive website",
+    "language": "English",
+    "futureLanguage": "Telugu after reviewed translation",
+    "brandTagline": "Journey Within. Journey Beyond.",
+    "experienceYears": 15,
+    "legalName": "PYRA MYTHRI SPIRITUAL TOURS AND TREKKINGS LLP",
+    "registration": "AAH-7017",
+    "email": "pyramythri@gmail.com",
+    "audience": "Spiritual seekers, meditation practitioners, families, individuals and all age groups; confirm age, mobility and activity suitability before booking."
+  },
+  "design": {
+    "palette": {
+      "forest": "#244C3B",
+      "gold": "#C99B45",
+      "ivory": "#FFF8E7",
+      "orange": "#E85D13",
+      "navy": "#142B4A",
+      "white": "#FFFFFF"
+    },
+    "typography": "Elegant serif headings and highly readable sans-serif body; minimum 16px body",
+    "style": "Peaceful premium editorial travel design, generous whitespace, subtle lotus motifs, accessible contrast, restrained motion",
+    "logo": {
+      "sourceAsset": "karnatakaPoster",
+      "instruction": "Crop only the existing Yogi Tours logo from bottom-left of poster, without redesigning; use text wordmark if crop is not clean."
+    },
+    "imagePolicy": "Decode original assets to public/assets. Never regenerate, retouch, stretch or alter partner faces. Use contain for posters and portraits. Use a clean gradient or licensed destination photography for hero; no fabricated customer photographs."
+  },
+  "navigation": [
+    "Home",
+    "Upcoming Tours",
+    "Our Philosophy",
+    "About Us",
+    "FAQs",
+    "Contact"
+  ],
+  "sections": [
+    {
+      "id": "home",
+      "type": "hero",
+      "headline": "Explore the World. Discover Yourself.",
+      "subheadline": "Sacred journeys, meditation, nature and conscious living — with Yogi Tours.",
+      "primaryCTA": {
+        "label": "Explore Upcoming Tours",
+        "href": "#tours"
+      },
+      "secondaryCTA": {
+        "label": "Talk to Our Team",
+        "href": "#contact"
+      }
+    },
+    {
+      "id": "trust",
+      "type": "trust-strip",
+      "items": [
+        "15 years of travel experience",
+        "Spiritual and meditation journeys",
+        "Vegetarian travel experiences",
+        "Personal travel enquiries"
+      ]
+    },
+    {
+      "id": "tours",
+      "type": "tour-cards",
+      "headline": "Upcoming Journeys 2027",
+      "tourIds": [
+        "karnataka",
+        "health",
+        "gujarat"
+      ],
+      "instruction": "Show dates, price, duration, route, poster if available, itinerary accordion, inclusions/exclusions where supplied, brochure download and WhatsApp enquiry. For Gujarat use a labeled brochure cover preview or a typographic card."
+    },
+    {
+      "id": "philosophy",
+      "type": "editorial",
+      "headline": "Travel with Awareness. Live with Purpose.",
+      "body": "Inspired by the spiritual teachings of Brahmarshi Subhash Patriji, our vision brings together meditation, vegetarian living, nature and meaningful human connections. Every journey is an invitation to pause, reflect and explore.",
+      "note": "Do not claim official affiliation or use third-party logos or portraits without approval."
+    },
+    {
+      "id": "experiences",
+      "type": "feature-grid",
+      "headline": "More Than a Destination",
+      "items": [
+        "Sacred heritage",
+        "Meditation and mindfulness",
+        "Nature and scenic journeys",
+        "Vegetarian living",
+        "Holistic wellness",
+        "Community and connection"
+      ]
+    },
+    {
+      "id": "wellness",
+      "type": "feature",
+      "headline": "Ultimate Health Festival",
+      "asset": "healthPoster",
+      "href": "https://uhfest.com/",
+      "body": "Explore physical, mental, emotional, spiritual and social well-being through a dedicated retreat."
+    },
+    {
+      "id": "about",
+      "type": "team",
+      "headline": "Meet the People Behind Your Journey",
+      "body": "Yogi Tours brings 15 years of travel experience to meaningful spiritual journeys. Connect directly with our partners.",
+      "partnerIds": [
+        "ganesh",
+        "navakanth"
+      ]
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "headline": "Explore Our Upcoming Experiences",
+      "assets": [
+        "karnatakaPoster",
+        "healthPoster"
+      ],
+      "note": "Promotional posters, not verified documentary photographs. Add genuine past-tour photographs only when supplied."
+    },
+    {
+      "id": "testimonials",
+      "type": "optional",
+      "publish": false,
+      "note": "Enable only after receiving genuine customer reviews and consent."
+    },
+    {
+      "id": "faq",
+      "type": "accordion",
+      "items": [
+        {
+          "q": "Can all age groups enquire?",
+          "a": "Yes. Families, individuals and all age groups are welcome to enquire. Please confirm suitability for children, older travellers and individual mobility needs."
+        },
+        {
+          "q": "Do I need meditation experience?",
+          "a": "Beginners are welcome to enquire; confirm the programme requirements with our team."
+        },
+        {
+          "q": "Is vegetarian food available?",
+          "a": "Karnataka and Gujarat are pure vegetarian tours. The festival advertises healthy and sattvic nutrition."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Send a WhatsApp enquiry or call our partners. Booking is confirmed only by the organiser."
+        },
+        {
+          "q": "What are the payment and cancellation terms?",
+          "a": "Karnataka and Gujarat brochures specify a 50% advance and balance at least 20 days before departure. Request the complete written cancellation policy before paying; some cancellation intervals are not specified."
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "enquiry",
+      "headline": "Begin Your Spiritual Journey",
+      "fields": [
+        "Full name",
+        "Mobile / WhatsApp number",
+        "Selected tour",
+        "Number of travellers",
+        "Optional message",
+        "Consent to be contacted"
+      ],
+      "submitMode": "Open WhatsApp with encoded enquiry after validation; do not claim a booking or store data without configured backend."
+    },
+    {
+      "id": "footer",
+      "type": "footer",
+      "items": [
+        "Brand",
+        "Partner contacts",
+        "Email",
+        "LLP registration",
+        "Festival website",
+        "Privacy notice",
+        "Booking terms"
+      ],
+      "credit": "Optional developer credit: HB AI Innovations, only if approved."
+    }
+  ],
+  "tours": [
+    {
+      "id": "karnataka",
+      "title": "Karnataka Spiritual & Meditation Yatra",
+      "start": "2027-01-22",
+      "end": "2027-01-28",
+      "dateLabel": "22–28 January 2027",
+      "days": 7,
+      "nights": 6,
+      "priceINR": 24000,
+      "route": "Bangalore to Bangalore",
+      "poster": "karnatakaPoster",
+      "brochure": "karnatakaBrochure",
+      "description": "Sacred temples, morning meditation and scenic Western Ghats journeys.",
+      "highlights": [
+        "Mysuru",
+        "Kushalnagar / Namdroling Golden Temple",
+        "Madikeri",
+        "Kukke Subramanya",
+        "Udupi",
+        "Kollur Mookambika",
+        "Dharmasthala",
+        "Horanadu Annapoorneshwari",
+        "Sringeri"
+      ],
+      "itinerary": [
+        "Bangalore – Mysuru; Mysore Palace, Chamundi Hills if time permits",
+        "Mysuru – Kushalnagar – Madikeri; Golden Temple and Raja’s Seat",
+        "Madikeri – Kukke Subramanya – Udupi",
+        "Udupi – Kollur – Dharmasthala",
+        "Dharmasthala – Horanadu via Kalasa",
+        "Horanadu – Sringeri; meditation near Tunga River",
+        "Sringeri – Bangalore"
+      ],
+      "includes": [
+        "Triple-sharing accommodation",
+        "Breakfast, lunch and dinner; pure vegetarian",
+        "Private vehicle transfers and sightseeing",
+        "Government taxes"
+      ],
+      "excludes": [
+        "Entrance fees",
+        "Tips and donations",
+        "Unspecified local transport",
+        "Personal expenses",
+        "Other unspecified services"
+      ],
+      "transport": "25-seater tourist bus",
+      "notes": "Timings and routes are approximate; days 3 and 4 involve long drives.",
+      "currency": "INR",
+      "priceBasis": "per person",
+      "availability": "Contact organiser",
+      "enquiryUrl": "https://wa.me/919494244019?text=Namaste%20Yogi%20Tours%21%20I%20would%20like%20to%20enquire%20about%20Karnataka%20Spiritual%20%26%20Meditation%20Yatra."
+    },
+    {
+      "id": "health",
+      "title": "Ultimate Health Festival",
+      "start": "2027-02-15",
+      "end": "2027-02-20",
+      "dateLabel": "15–20 February 2027",
+      "days": 6,
+      "nights": 5,
+      "priceINR": 25000,
+      "route": "Araku Hills, Aranya Resorts",
+      "poster": "healthPoster",
+      "website": "https://uhfest.com/",
+      "description": "A six-day holistic wellness retreat for body, mind and soul, combining ancient wisdom and modern wellness practices.",
+      "highlights": [
+        "Meditation",
+        "Yoga",
+        "Acupuncture",
+        "Body massage",
+        "Water therapy",
+        "Counseling",
+        "Nutrition and sattvic food",
+        "Dance",
+        "Bhajan",
+        "Rain dance",
+        "Sports activities",
+        "Satsang"
+      ],
+      "notes": "Advertised mobile-free experience; confirm emergency contact arrangements, practitioner credentials, suitability and individual activity participation. Wellness activities are not a substitute for medical care. Confirm room category and inclusions with the organiser.",
+      "currency": "INR",
+      "priceBasis": "per person",
+      "availability": "Contact organiser",
+      "enquiryUrl": "https://wa.me/919494244019?text=Namaste%20Yogi%20Tours%21%20I%20would%20like%20to%20enquire%20about%20Ultimate%20Health%20Festival."
+    },
+    {
+      "id": "gujarat",
+      "title": "Gujarat Spiritual Yatra 2027",
+      "start": "2027-03-12",
+      "end": "2027-03-19",
+      "dateLabel": "12–19 March 2027",
+      "days": 8,
+      "nights": 7,
+      "priceINR": 28000,
+      "route": "Ahmedabad to Ahmedabad",
+      "brochure": "gujaratBrochure",
+      "description": "Krishna’s divine land, Somnath Jyotirlinga and Gujarat’s sacred heritage.",
+      "highlights": [
+        "Sabarmati Ashram",
+        "Akshardham",
+        "Statue of Unity",
+        "Somnath Jyotirlinga",
+        "Bhalka Tirth",
+        "Porbandar",
+        "Dwarkadhish Temple",
+        "Bet Dwarka",
+        "Nageshwar Jyotirlinga"
+      ],
+      "itinerary": [
+        "Ahmedabad arrival – Sabarmati Ashram – Akshardham",
+        "Ahmedabad – Statue of Unity – Vadodara",
+        "Vadodara – Somnath",
+        "Somnath pilgrimage and local sightseeing",
+        "Somnath – Porbandar – Dwarka",
+        "Dwarka pilgrimage circuit",
+        "Dwarka – Ahmedabad",
+        "Breakfast and departure"
+      ],
+      "includes": [
+        "Twin-sharing accommodation for 7 nights",
+        "Breakfast, lunch and dinner; pure vegetarian",
+        "Private vehicle transfers and sightseeing",
+        "Applicable government taxes"
+      ],
+      "excludes": [
+        "Entry and viewing-gallery tickets unless included in final quotation",
+        "Tips, donations and offerings",
+        "Unspecified local transfers",
+        "Personal expenses",
+        "Pony, palki and helicopter services",
+        "Other unspecified services"
+      ],
+      "notes": "Darshan, attractions and local transfers subject to operating schedules. Long driving days. Brochure destination visuals are AI-generated illustrations.",
+      "currency": "INR",
+      "priceBasis": "per person",
+      "availability": "Contact organiser",
+      "enquiryUrl": "https://wa.me/919494244019?text=Namaste%20Yogi%20Tours%21%20I%20would%20like%20to%20enquire%20about%20Gujarat%20Spiritual%20Yatra%202027."
+    }
+  ],
+  "partners": [
+    {
+      "id": "ganesh",
+      "name": "T Ganesh",
+      "role": "Partner, Yogi Tours",
+      "portrait": "ganeshPortrait",
+      "phone": "+919949322506",
+      "displayPhone": "+91 99493 22506",
+      "whatsapp": "https://wa.me/919949322506?text=Namaste%20Yogi%20Tours%21%20I%20would%20like%20to%20enquire%20about%20a%20tour."
+    },
+    {
+      "id": "navakanth",
+      "name": "M Navakanth",
+      "role": "Partner, Yogi Tours",
+      "portrait": "navakanthPortrait",
+      "phone": "+919494244019",
+      "displayPhone": "+91 94942 44019",
+      "whatsapp": "https://wa.me/919494244019?text=Namaste%20Yogi%20Tours%21%20I%20would%20like%20to%20enquire%20about%20a%20tour."
+    }
+  ],
+  "assistants": {
+    "voice": {
+      "label": "Call AI Voice Agent",
+      "icon": "phone",
+      "phone": "+917965861331",
+      "displayPhone": "+91 7965861331",
+      "href": "tel:+917965861331",
+      "status": "Number supplied; call connectivity not tested"
+    },
+    "chatbot": {
+      "label": "Chat with Yogi Tours",
+      "icon": "message-circle",
+      "endpoint": null,
+      "mode": "Local FAQ and tour information assistant with WhatsApp handoff until live endpoint is provided",
+      "rules": [
+        "Use only approved tour data",
+        "Never invent availability, payment confirmation or medical outcomes",
+        "Clearly label FAQ assistant; do not pretend live AI integration"
+      ]
+    }
+  },
+  "implementation": {
+    "stack": "Next.js or React with TypeScript and responsive CSS",
+    "instructions": [
+      "Build a single page using sections in supplied order; skip unpublished sections.",
+      "Extract embedded base64 assets byte-for-byte into public/assets; do not render base64 in source markup.",
+      "Use sticky navigation, mobile menu, keyboard accessible accordions, clear focus states, lazy-loaded images and reduced-motion support.",
+      "Implement tel links and WhatsApp links; add floating phone and chat icons without covering content.",
+      "Provide local FAQ chatbot with tour selection and human handoff; integrate actual chatbot only after endpoint supplied.",
+      "Offer brochure downloads from original PDF files.",
+      "Use no fabricated testimonials, seat counts, ratings, affiliations, health guarantees or booking confirmations.",
+      "Do not expose bank account details on landing page; provide verified payment instructions privately.",
+      "Add SEO title and description, semantic headings and responsive layout.",
+      "Test all links, forms, mobile widths and asset integrity before deployment."
+    ],
+    "seoTitle": "Yogi Tours | Spiritual Tours, Meditation Yatras & Wellness Retreats",
+    "seoDescription": "Explore Yogi Tours spiritual journeys and wellness retreats in 2027: Karnataka, Ultimate Health Festival in Araku and Gujarat. Enquire directly with our team."
+  },
+  "reviewBeforeLaunch": [
+    "Confirm current tour prices, availability and room categories",
+    "Confirm complete cancellation policy and age/activity suitability",
+    "Confirm rights to logo, posters, partner portraits and any spiritual imagery",
+    "Verify voice number connectivity and provide live chatbot URL if required",
+    "Confirm privacy notice and legal business details",
+    "Karnataka poster order differs from detailed brochure; use brochure day-wise order",
+    "No original past-tour gallery or testimonials supplied"
+  ],
+  "assets": {
+    "healthPoster": {
+      "filename": "WhatsApp Image 2026-12-12 at 2.59.37 PM.jpeg",
+      "mimeType": "image/jpeg",
+      "encoding": "base64",
+      "sha256": "01e74a3ada4841b5f2d8cb00e1e28cfe370de7de7e21c1ce77fbdc2f430b86cb",
+      "path": "assets/healthPoster.jpeg"
+    },
+    "karnatakaPoster": {
+      "filename": "WhatsApp Image 2026-12-12 at 3.00.11 PM.jpeg",
+      "mimeType": "image/jpeg",
+      "encoding": "base64",
+      "sha256": "698352c5922c93dca5a44ef742b28e37b2a8d61335b08f6dcd1caafcea50f6c8",
+      "path": "assets/karnatakaPoster.jpeg"
+    },
+    "ganeshPortrait": {
+      "filename": "image(20261212-093439).png",
+      "mimeType": "image/png",
+      "encoding": "base64",
+      "sha256": "4d2ed6cbddd62402c712f6fd8d59146e75575b1ab64a55ab1a3f536e8cd45c74",
+      "path": "assets/ganeshPortrait.png"
+    },
+    "navakanthPortrait": {
+      "filename": "image(20261212-093456).png",
+      "mimeType": "image/png",
+      "encoding": "base64",
+      "sha256": "8e37564e4d6af2c1ed1248ba265dd7588ebc81edfaf19d3c76a61a1adb592349",
+      "path": "assets/navakanthPortrait.png"
+    },
+    "karnatakaBrochure": {
+      "filename": "Yogi_Tours_Karnataka_Spiritual_Yatra_22-28_January_2027_Without_Page_4(2).pdf",
+      "mimeType": "application/pdf",
+      "encoding": "base64",
+      "sha256": "e54ccb33cf6f3d7fe8a70f8660361ea14f06416641308984786c5d7c6edd1323",
+      "path": "assets/karnatakaBrochure.pdf"
+    },
+    "gujaratBrochure": {
+      "filename": "Yogi_Tours_Gujarat_Spiritual_Yatra_2027_Brochure(1).pdf",
+      "mimeType": "application/pdf",
+      "encoding": "base64",
+      "sha256": "17bc4c7c6d3bbf1c21b1ce6417354fe7d1a67947131cfd6588cccdab8972f3cb",
+      "path": "assets/gujaratBrochure.pdf"
+    }
+  }
+}
